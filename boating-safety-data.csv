@@ -1,0 +1,31 @@
+Category,Primary contributing factor,Incidents,Deaths,Injuries
+Environment,Congested waters,26,1,0
+Environment,Dam / Lock,8,4,5
+Environment,Force of wake/wave,212,7,153
+Environment,Hazardous waters,161,45,53
+Environment,Heavy weather,198,49,99
+Environment,Missing/inadequate aids to navigation,10,0,0
+Environment,Navigation aid not performing properly,6,0,2
+Failure of boat or boat equipment,Equipment failure,60,9,16
+Failure of boat or boat equipment,Hull failure,61,7,7
+Failure of boat or boat equipment,Machinery failure,299,13,80
+Loading of passengers or gear,Improper anchoring,38,6,6
+Loading of passengers or gear,Improper loading,17,4,8
+Loading of passengers or gear,Overloading,27,8,19
+Loading of passengers or gear,"People on gunwale, bow or transom",34,9,25
+Miscellaneous,Ignition of spilled fuel or vapor,65,1,75
+Miscellaneous,Other,142,30,88
+Miscellaneous,Sudden medical condition,19,14,4
+Miscellaneous,Unknown,261,123,72
+Operation of boat,Alcohol use,187,70,145
+Operation of boat,Drug use,8,7,5
+Operation of boat,Excessive speed,246,27,200
+Operation of boat,Failure to vent,30,2,35
+Operation of boat,Improper lookout,350,17,211
+Operation of boat,Inadequate on-board navigation lights,10,2,10
+Operation of boat,Navigation rules violation,96,6,93
+Operation of boat,Operator inattention,788,44,423
+Operation of boat,Operator inexperience,413,49,179
+Operation of boat,"Restricted vision (e.g., fog)",42,7,38
+Operation of boat,Sharp turn,75,6,68
+Operation of boat,Starting in gear,1,1,0
